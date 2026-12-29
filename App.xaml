@@ -1,9 +1,0 @@
-<Application x:Class="RelojFlotanteWin.App"
-             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             StartupUri="MainWindow.xaml">
-    <Application.Resources>
-        <SolidColorBrush x:Key="AccentBrush" Color="#FF60A5FA" />
-        <SolidColorBrush x:Key="MutedBrush" Color="#FFB7C3D3" />
-    </Application.Resources>
-</Application>
